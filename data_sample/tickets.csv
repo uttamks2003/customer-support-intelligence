@@ -1,0 +1,11 @@
+ticket_id,customer_name,subject,message,category,status,priority,created_at
+T001,Asha Rao,Refund not received,I returned my headphones two weeks ago and still have no refund.,billing,open,high,2026-11-01
+T002,Mark Chen,Cannot log in,Password reset email never arrives.,account,open,high,2026-11-01
+T003,Priya Nair,Delivery delayed,My order was due on Monday and tracking has not updated.,shipping,pending,medium,2026-11-02
+T004,Tom Becker,Wrong item delivered,I received a blue kettle instead of the red one I ordered.,shipping,open,high,2026-11-02
+T005,Lena Fischer,How do I change my address?,I moved and want to update my delivery address on my account.,account,closed,low,2026-11-03
+T006,Omar Hassan,Charged twice,My card was charged two times for the same order.,billing,open,high,2026-11-03
+T007,Sara Kim,Product feature question,Does the smart bulb work with voice assistants?,product,closed,low,2026-11-04
+T008,Diego Ruiz,App crashes at checkout,The app closes every time I press pay.,technical,open,high,2026-11-05
+T009,Mei Lin,Discount code not working,,promotions,open,medium,2026-11-05
+T010,Ravi Patel,Invoice copy needed,Please send me a PDF invoice for order 5521.,billing,closed,low,2026-11-06
