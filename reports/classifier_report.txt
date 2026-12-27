@@ -1,0 +1,45 @@
+SYNTHETIC DATA: test tickets use phrasings never seen in training.
+Scores measure generalisation to new wording, not real customer tickets.
+
+Total rows: 480   Train: 360   Test: 120
+
+Baseline accuracy (most frequent): 0.167
+
+Baseline report:
+              precision    recall  f1-score   support
+
+     account      0.167     1.000     0.286        20
+     billing      0.000     0.000     0.000        20
+     product      0.000     0.000     0.000        20
+  promotions      0.000     0.000     0.000        20
+    shipping      0.000     0.000     0.000        20
+   technical      0.000     0.000     0.000        20
+
+    accuracy                          0.167       120
+   macro avg      0.028     0.167     0.048       120
+weighted avg      0.028     0.167     0.048       120
+
+Model accuracy: 0.783
+
+Model report:
+              precision    recall  f1-score   support
+
+     account      1.000     0.600     0.750        20
+     billing      0.645     1.000     0.784        20
+     product      0.810     0.850     0.829        20
+  promotions      0.529     0.450     0.486        20
+    shipping      1.000     0.800     0.889        20
+   technical      0.870     1.000     0.930        20
+
+    accuracy                          0.783       120
+   macro avg      0.809     0.783     0.778       120
+weighted avg      0.809     0.783     0.778       120
+
+Confusion matrix (rows = actual, columns = predicted):
+                   pred_account  pred_billing  pred_product  pred_promotions  pred_shipping  pred_technical
+actual_account               12             0             0                8              0               0
+actual_billing                0            20             0                0              0               0
+actual_product                0             0            17                0              0               3
+actual_promotions             0            11             0                9              0               0
+actual_shipping               0             0             4                0             16               0
+actual_technical              0             0             0                0              0              20

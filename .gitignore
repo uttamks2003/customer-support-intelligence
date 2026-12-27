@@ -4,3 +4,4 @@ __pycache__/
 .env
 *.db
 data_sample/tickets_cleaned.csv
+models/

@@ -1,0 +1,481 @@
+ticket_id,text,category,split,is_synthetic
+S001,my student discount disappeared from my account,promotions,train,True
+S002,my order 8144 has not arrived yet,shipping,train,True
+S003,what is the battery life of the headphones,product,train,True
+S004,notifications stopped working after the last update,technical,train,True
+S005,i got logged out and cant get back in,account,test,True
+S006,is the kettle dishwasher safe,product,train,True
+S007,my refund for order 9935 has not arrived,billing,train,True
+S008,the login page keeps rejecting my password,account,train,True
+S009,which colours does the backpack come in,product,train,True
+S010,my package for order 4443 arrived damaged,shipping,train,True
+S011,"got a double payment taken from my account, order 5889",billing,test,True
+S012,what material is the yoga mat made from,product,test,True
+S013,the app crashes when I press pay,technical,train,True
+S014,the login page keeps rejecting my password,account,train,True
+S015,I cannot log in to my account,account,train,True
+S016,can you apply the loyalty discount to my past order 6881,promotions,test,True
+S017,I cannot log in to my account,account,train,True
+S018,i got logged out and cant get back in,account,test,True
+S019,my password reset email never arrives,account,train,True
+S020,please send a receipt for payment 5374,billing,train,True
+S021,there is an unexpected fee on my bill for order 8019,billing,train,True
+S022,which colours does the backpack come in,product,train,True
+S023,is this camera waterproof,product,train,True
+S024,there is an unexpected fee on my bill for order 1711,billing,train,True
+S025,is the speaker compatible with bluetooth 5,product,test,True
+S026,the app crashes when I press pay,technical,train,True
+S027,how do I delete my profile and saved details,account,train,True
+S028,how do I delete my profile and saved details,account,train,True
+S029,my account is locked after too many attempts,account,train,True
+S030,why was I debited more than the total for order 2489,billing,train,True
+S031,is the kettle dishwasher safe,product,train,True
+S032,the page never finishes loading on my phone,technical,train,True
+S033,"can you check the amount on invoice 9479, it looks higher than agreed",billing,test,True
+S034,there is an unexpected fee on my bill for order 4598,billing,train,True
+S035,my student discount disappeared from my account,promotions,train,True
+S036,app keeps force closing whenever i open the camera tab,technical,test,True
+S037,my account is locked after too many attempts,account,train,True
+S038,my account is locked after too many attempts,account,train,True
+S039,the page never finishes loading on my phone,technical,train,True
+S040,still waiting on my money back for the cancelled order 9317,billing,test,True
+S041,my account is locked after too many attempts,account,train,True
+S042,"where is my parcel, it was due last week, order 3267",shipping,test,True
+S043,can I combine two discount codes,promotions,train,True
+S044,can I combine two discount codes,promotions,train,True
+S045,is the black friday deal still on for my order,promotions,test,True
+S046,my student discount disappeared from my account,promotions,train,True
+S047,is the speaker compatible with bluetooth 5,product,test,True
+S048,what is the battery life of the headphones,product,train,True
+S049,how do I delete my profile and saved details,account,train,True
+S050,where is the reward points bonus I was promised,promotions,test,True
+S051,my password reset email never arrives,account,train,True
+S052,why was I debited more than the total for order 9669,billing,train,True
+S053,"where is my parcel, it was due last week, order 5681",shipping,test,True
+S054,the mobile app freezes on startup,technical,train,True
+S055,the page never finishes loading on my phone,technical,train,True
+S056,the website shows an error page at checkout,technical,train,True
+S057,order 9702 has shown out for delivery for 3 days now,shipping,test,True
+S058,my account is locked after too many attempts,account,train,True
+S059,two-factor code is not being sent to my phone,account,train,True
+S060,the sale price was not applied to my basket,promotions,train,True
+S061,my refund for order 7912 has not arrived,billing,train,True
+S062,I need to change the delivery date for order 7291,shipping,train,True
+S063,the page never finishes loading on my phone,technical,train,True
+S064,the invoice for order 5339 shows the wrong amount,billing,train,True
+S065,I want to change the email linked to my profile,account,train,True
+S066,the invoice for order 5040 shows the wrong amount,billing,train,True
+S067,"can someone reset my username, I forgot which one I used",account,test,True
+S068,my account is locked after too many attempts,account,train,True
+S069,the mobile app freezes on startup,technical,train,True
+S070,will the air fryer fit under a standard kitchen cabinet,product,test,True
+S071,two-factor code is not being sent to my phone,account,train,True
+S072,how long does the vacuum battery last on one charge,product,test,True
+S073,promo code ignored at checkout even though its still in date,promotions,test,True
+S074,"can someone reset my username, I forgot which one I used",account,test,True
+S075,notifications stopped working after the last update,technical,train,True
+S076,what material is the yoga mat made from,product,test,True
+S077,I need to change the delivery date for order 3417,shipping,train,True
+S078,my password reset email never arrives,account,train,True
+S079,order 1822 has shown out for delivery for 3 days now,shipping,test,True
+S080,I want to change the email linked to my profile,account,train,True
+S081,how do I delete my profile and saved details,account,train,True
+S082,the driver left my box with a neighbour without asking,shipping,train,True
+S083,please send a receipt for payment 6514,billing,train,True
+S084,can I combine two discount codes,promotions,train,True
+S085,there is an unexpected fee on my bill for order 1188,billing,train,True
+S086,I cannot log in to my account,account,train,True
+S087,money still not back on my card from return 7252,billing,train,True
+S088,the voucher says valid but the checkout rejects it,promotions,train,True
+S089,my student discount disappeared from my account,promotions,train,True
+S090,the courier says delivered but nothing was at my door for order 2530,shipping,train,True
+S091,is the kettle dishwasher safe,product,train,True
+S092,the page never finishes loading on my phone,technical,train,True
+S093,which colours does the backpack come in,product,train,True
+S094,please send a receipt for payment 3286,billing,train,True
+S095,order 8373 has shown out for delivery for 3 days now,shipping,test,True
+S096,I was charged twice for order 1488,billing,train,True
+S097,what is the battery life of the headphones,product,train,True
+S098,I cannot log in to my account,account,train,True
+S099,money still not back on my card from return 4611,billing,train,True
+S100,money still not back on my card from return 6930,billing,train,True
+S101,I cannot log in to my account,account,train,True
+S102,I need to change the delivery date for order 6967,shipping,train,True
+S103,does the blender have a warranty,product,train,True
+S104,the parcel for order 1685 was delivered to the wrong house,shipping,train,True
+S105,the website shows an error page at checkout,technical,train,True
+S106,when will order 6378 be dispatched,shipping,train,True
+S107,I was charged twice for order 2796,billing,train,True
+S108,"payment page gives a 500 error, cant finish buying",technical,test,True
+S109,what is the battery life of the headphones,product,train,True
+S110,I want to change the email linked to my profile,account,train,True
+S111,order 9976 has shown out for delivery for 3 days now,shipping,test,True
+S112,can I combine two discount codes,promotions,train,True
+S113,I need to change the delivery date for order 7888,shipping,train,True
+S114,the box for 2988 came crushed and the item is broken,shipping,test,True
+S115,what size is the medium jacket in centimetres,product,train,True
+S116,I was not given the promotional price shown in the advert,promotions,train,True
+S117,is the kettle dishwasher safe,product,train,True
+S118,the page never finishes loading on my phone,technical,train,True
+S119,which colours does the backpack come in,product,train,True
+S120,my password reset email never arrives,account,train,True
+S121,can I combine two discount codes,promotions,train,True
+S122,my student discount disappeared from my account,promotions,train,True
+S123,the driver left my box with a neighbour without asking,shipping,train,True
+S124,my refund for order 1409 has not arrived,billing,train,True
+S125,my order 6862 has not arrived yet,shipping,train,True
+S126,"can you check the amount on invoice 7118, it looks higher than agreed",billing,test,True
+S127,does the blender have a warranty,product,train,True
+S128,how long does the vacuum battery last on one charge,product,test,True
+S129,I was charged twice for order 3615,billing,train,True
+S130,"can you check the amount on invoice 2982, it looks higher than agreed",billing,test,True
+S131,app keeps force closing whenever i open the camera tab,technical,test,True
+S132,my discount code is not working,promotions,train,True
+S133,"hi, sorry to bother you, but my card was billed two times for order 3664",billing,train,True
+S134,what size is the medium jacket in centimetres,product,train,True
+S135,two-factor code is not being sent to my phone,account,train,True
+S136,when will order 2146 be dispatched,shipping,train,True
+S137,the voucher says valid but the checkout rejects it,promotions,train,True
+S138,the parcel for order 8041 was delivered to the wrong house,shipping,train,True
+S139,my order 3938 has not arrived yet,shipping,train,True
+S140,the page never finishes loading on my phone,technical,train,True
+S141,is this camera waterproof,product,train,True
+S142,app keeps force closing whenever i open the camera tab,technical,test,True
+S143,the parcel for order 1400 was delivered to the wrong house,shipping,train,True
+S144,the update broke the login screen on my tablet,technical,test,True
+S145,the courier says delivered but nothing was at my door for order 6000,shipping,train,True
+S146,can you apply the loyalty discount to my past order 6661,promotions,test,True
+S147,search results do not load and the spinner just spins,technical,test,True
+S148,when will order 9785 be dispatched,shipping,train,True
+S149,the sale price was not applied to my basket,promotions,train,True
+S150,which colours does the backpack come in,product,train,True
+S151,can I combine two discount codes,promotions,train,True
+S152,"my profile shows someone else's name, please fix",account,test,True
+S153,my password reset email never arrives,account,train,True
+S154,which colours does the backpack come in,product,train,True
+S155,my student discount disappeared from my account,promotions,train,True
+S156,please send a receipt for payment 9179,billing,train,True
+S157,my account is locked after too many attempts,account,train,True
+S158,app keeps force closing whenever i open the camera tab,technical,test,True
+S159,my account is locked after too many attempts,account,train,True
+S160,my password reset email never arrives,account,train,True
+S161,what size is the medium jacket in centimetres,product,train,True
+S162,is the speaker compatible with bluetooth 5,product,test,True
+S163,order 4919 has shown out for delivery for 3 days now,shipping,test,True
+S164,my order 4164 has not arrived yet,shipping,train,True
+S165,my package for order 6974 arrived damaged,shipping,train,True
+S166,which colours does the backpack come in,product,train,True
+S167,the update broke the login screen on my tablet,technical,test,True
+S168,what material is the yoga mat made from,product,test,True
+S169,my package for order 6753 arrived damaged,shipping,train,True
+S170,"unable to sign in since yesterday, it says invalid credentials",account,test,True
+S171,please send a receipt for payment 1525,billing,train,True
+S172,my package for order 2137 arrived damaged,shipping,train,True
+S173,is the speaker compatible with bluetooth 5,product,test,True
+S174,my package for order 7691 arrived damaged,shipping,train,True
+S175,does the smart bulb work with voice assistants,product,train,True
+S176,the site times out when I add items to the cart,technical,train,True
+S177,the site times out when I add items to the cart,technical,train,True
+S178,the site times out when I add items to the cart,technical,train,True
+S179,is the speaker compatible with bluetooth 5,product,test,True
+S180,"got a double payment taken from my account, order 4946",billing,test,True
+S181,I need to change the delivery date for order 4652,shipping,train,True
+S182,when will order 3851 be dispatched,shipping,train,True
+S183,app keeps force closing whenever i open the camera tab,technical,test,True
+S184,my refund for order 4582 has not arrived,billing,train,True
+S185,tracking for order 5920 has not updated for days,shipping,train,True
+S186,does the smart bulb work with voice assistants,product,train,True
+S187,the parcel for order 2771 was delivered to the wrong house,shipping,train,True
+S188,"unable to sign in since yesterday, it says invalid credentials",account,test,True
+S189,"unable to sign in since yesterday, it says invalid credentials",account,test,True
+S190,order 4585 has shown out for delivery for 3 days now,shipping,test,True
+S191,I was not given the promotional price shown in the advert,promotions,train,True
+S192,my package for order 3085 arrived damaged,shipping,train,True
+S193,"unable to sign in since yesterday, it says invalid credentials",account,test,True
+S194,"payment page gives a 500 error, cant finish buying",technical,test,True
+S195,"hi, sorry to bother you, but my card was billed two times for order 6820",billing,train,True
+S196,how do I delete my profile and saved details,account,train,True
+S197,promo code ignored at checkout even though its still in date,promotions,test,True
+S198,what material is the yoga mat made from,product,test,True
+S199,there is an unexpected fee on my bill for order 8428,billing,train,True
+S200,money still not back on my card from return 3591,billing,train,True
+S201,my password reset email never arrives,account,train,True
+S202,where is the reward points bonus I was promised,promotions,test,True
+S203,my student discount disappeared from my account,promotions,train,True
+S204,my refund for order 9797 has not arrived,billing,train,True
+S205,my account is locked after too many attempts,account,train,True
+S206,"my profile shows someone else's name, please fix",account,test,True
+S207,videos will not play in the app,technical,train,True
+S208,the driver left my box with a neighbour without asking,shipping,train,True
+S209,the website shows an error page at checkout,technical,train,True
+S210,"unable to sign in since yesterday, it says invalid credentials",account,test,True
+S211,chrgd twice for ordr 9645 pls help,billing,test,True
+S212,how long does the vacuum battery last on one charge,product,test,True
+S213,tracking for order 5279 has not updated for days,shipping,train,True
+S214,the app crashes when I press pay,technical,train,True
+S215,my order 9518 has not arrived yet,shipping,train,True
+S216,does the blender have a warranty,product,train,True
+S217,my account is locked after too many attempts,account,train,True
+S218,where is the reward points bonus I was promised,promotions,test,True
+S219,what is the battery life of the headphones,product,train,True
+S220,I need to change the delivery date for order 5371,shipping,train,True
+S221,the coupon from the newsletter has expired,promotions,train,True
+S222,the box for 9486 came crushed and the item is broken,shipping,test,True
+S223,notifications stopped working after the last update,technical,train,True
+S224,is this camera waterproof,product,train,True
+S225,does this laptop come with a charger,product,train,True
+S226,"my profile shows someone else's name, please fix",account,test,True
+S227,does the smart bulb work with voice assistants,product,train,True
+S228,the driver left my box with a neighbour without asking,shipping,train,True
+S229,which colours does the backpack come in,product,train,True
+S230,I signed up for the welcome offer but never got the code,promotions,train,True
+S231,the voucher says valid but the checkout rejects it,promotions,train,True
+S232,does the blender have a warranty,product,train,True
+S233,does the smart bulb work with voice assistants,product,train,True
+S234,I signed up for the welcome offer but never got the code,promotions,train,True
+S235,my refund for order 5803 has not arrived,billing,train,True
+S236,videos will not play in the app,technical,train,True
+S237,I was not given the promotional price shown in the advert,promotions,train,True
+S238,where is the reward points bonus I was promised,promotions,test,True
+S239,how long does the vacuum battery last on one charge,product,test,True
+S240,the box for 5451 came crushed and the item is broken,shipping,test,True
+S241,I need to change the delivery date for order 8541,shipping,train,True
+S242,please send a receipt for payment 6155,billing,train,True
+S243,two-factor code is not being sent to my phone,account,train,True
+S244,"can you check the amount on invoice 1319, it looks higher than agreed",billing,test,True
+S245,the update broke the login screen on my tablet,technical,test,True
+S246,does the smart bulb work with voice assistants,product,train,True
+S247,two-factor code is not being sent to my phone,account,train,True
+S248,my password reset email never arrives,account,train,True
+S249,please send a receipt for payment 5741,billing,train,True
+S250,is the black friday deal still on for my order,promotions,test,True
+S251,search results do not load and the spinner just spins,technical,test,True
+S252,my discount code is not working,promotions,train,True
+S253,my discount code is not working,promotions,train,True
+S254,is this camera waterproof,product,train,True
+S255,my password reset email never arrives,account,train,True
+S256,I need to change the delivery date for order 6085,shipping,train,True
+S257,my account is locked after too many attempts,account,train,True
+S258,the page never finishes loading on my phone,technical,train,True
+S259,which colours does the backpack come in,product,train,True
+S260,videos will not play in the app,technical,train,True
+S261,can you apply the loyalty discount to my past order 5161,promotions,test,True
+S262,notifications stopped working after the last update,technical,train,True
+S263,"where is my parcel, it was due last week, order 2746",shipping,test,True
+S264,does the smart bulb work with voice assistants,product,train,True
+S265,the site times out when I add items to the cart,technical,train,True
+S266,i got logged out and cant get back in,account,test,True
+S267,the sale price was not applied to my basket,promotions,train,True
+S268,when will order 3532 be dispatched,shipping,train,True
+S269,"my profile shows someone else's name, please fix",account,test,True
+S270,I signed up for the welcome offer but never got the code,promotions,train,True
+S271,why was I debited more than the total for order 7216,billing,train,True
+S272,every time I open settings the screen goes white,technical,train,True
+S273,I need to change the delivery date for order 5088,shipping,train,True
+S274,money still not back on my card from return 8517,billing,train,True
+S275,"hi, sorry to bother you, but my card was billed two times for order 7572",billing,train,True
+S276,the mobile app freezes on startup,technical,train,True
+S277,what size is the medium jacket in centimetres,product,train,True
+S278,is this camera waterproof,product,train,True
+S279,the driver left my box with a neighbour without asking,shipping,train,True
+S280,when will order 6279 be dispatched,shipping,train,True
+S281,does the smart bulb work with voice assistants,product,train,True
+S282,the coupon from the newsletter has expired,promotions,train,True
+S283,my refund for order 2519 has not arrived,billing,train,True
+S284,pls reroute delivery of 8206 to my office,shipping,test,True
+S285,search results do not load and the spinner just spins,technical,test,True
+S286,which colours does the backpack come in,product,train,True
+S287,"hi, sorry to bother you, but my card was billed two times for order 4150",billing,train,True
+S288,search results do not load and the spinner just spins,technical,test,True
+S289,is the kettle dishwasher safe,product,train,True
+S290,pls reroute delivery of 5050 to my office,shipping,test,True
+S291,where is the reward points bonus I was promised,promotions,test,True
+S292,does the smart bulb work with voice assistants,product,train,True
+S293,the site times out when I add items to the cart,technical,train,True
+S294,order 3607 has shown out for delivery for 3 days now,shipping,test,True
+S295,is this camera waterproof,product,train,True
+S296,promo code ignored at checkout even though its still in date,promotions,test,True
+S297,my student discount disappeared from my account,promotions,train,True
+S298,does the smart bulb work with voice assistants,product,train,True
+S299,the driver left my box with a neighbour without asking,shipping,train,True
+S300,is the black friday deal still on for my order,promotions,test,True
+S301,my refund for order 7227 has not arrived,billing,train,True
+S302,can I combine two discount codes,promotions,train,True
+S303,app keeps force closing whenever i open the camera tab,technical,test,True
+S304,I was charged twice for order 4257,billing,train,True
+S305,tracking for order 6794 has not updated for days,shipping,train,True
+S306,what material is the yoga mat made from,product,test,True
+S307,please update the address on my account for order 1931,account,train,True
+S308,the voucher says valid but the checkout rejects it,promotions,train,True
+S309,I was not given the promotional price shown in the advert,promotions,train,True
+S310,I was not given the promotional price shown in the advert,promotions,train,True
+S311,there is an unexpected fee on my bill for order 3547,billing,train,True
+S312,my refund for order 5808 has not arrived,billing,train,True
+S313,the voucher says valid but the checkout rejects it,promotions,train,True
+S314,the login page keeps rejecting my password,account,train,True
+S315,where is the reward points bonus I was promised,promotions,test,True
+S316,"got a double payment taken from my account, order 6947",billing,test,True
+S317,"can you check the amount on invoice 4470, it looks higher than agreed",billing,test,True
+S318,the page never finishes loading on my phone,technical,train,True
+S319,there is an unexpected fee on my bill for order 5012,billing,train,True
+S320,videos will not play in the app,technical,train,True
+S321,still waiting on my money back for the cancelled order 6107,billing,test,True
+S322,the parcel for order 7755 was delivered to the wrong house,shipping,train,True
+S323,can I combine two discount codes,promotions,train,True
+S324,how do I delete my profile and saved details,account,train,True
+S325,videos will not play in the app,technical,train,True
+S326,I cannot log in to my account,account,train,True
+S327,which colours does the backpack come in,product,train,True
+S328,"hi, sorry to bother you, but my card was billed two times for order 1916",billing,train,True
+S329,I cannot log in to my account,account,train,True
+S330,what is the battery life of the headphones,product,train,True
+S331,"got a double payment taken from my account, order 6310",billing,test,True
+S332,my account is locked after too many attempts,account,train,True
+S333,the courier says delivered but nothing was at my door for order 7745,shipping,train,True
+S334,my refund for order 4814 has not arrived,billing,train,True
+S335,why was I debited more than the total for order 5557,billing,train,True
+S336,how long does the vacuum battery last on one charge,product,test,True
+S337,videos will not play in the app,technical,train,True
+S338,the page never finishes loading on my phone,technical,train,True
+S339,how do I delete my profile and saved details,account,train,True
+S340,the sale price was not applied to my basket,promotions,train,True
+S341,the page never finishes loading on my phone,technical,train,True
+S342,still waiting on my money back for the cancelled order 3504,billing,test,True
+S343,how do I delete my profile and saved details,account,train,True
+S344,i got logged out and cant get back in,account,test,True
+S345,my student discount disappeared from my account,promotions,train,True
+S346,my refund for order 3803 has not arrived,billing,train,True
+S347,the courier says delivered but nothing was at my door for order 1452,shipping,train,True
+S348,where is the reward points bonus I was promised,promotions,test,True
+S349,does this laptop come with a charger,product,train,True
+S350,I was not given the promotional price shown in the advert,promotions,train,True
+S351,the site times out when I add items to the cart,technical,train,True
+S352,the parcel for order 5349 was delivered to the wrong house,shipping,train,True
+S353,notifications stopped working after the last update,technical,train,True
+S354,videos will not play in the app,technical,train,True
+S355,pls reroute delivery of 8251 to my office,shipping,test,True
+S356,please update the address on my account for order 7209,account,train,True
+S357,the website shows an error page at checkout,technical,train,True
+S358,the app crashes when I press pay,technical,train,True
+S359,money still not back on my card from return 2584,billing,train,True
+S360,"unable to sign in since yesterday, it says invalid credentials",account,test,True
+S361,the driver left my box with a neighbour without asking,shipping,train,True
+S362,will the air fryer fit under a standard kitchen cabinet,product,test,True
+S363,which colours does the backpack come in,product,train,True
+S364,money still not back on my card from return 2040,billing,train,True
+S365,the app crashes when I press pay,technical,train,True
+S366,the sale price was not applied to my basket,promotions,train,True
+S367,still waiting on my money back for the cancelled order 4681,billing,test,True
+S368,will the air fryer fit under a standard kitchen cabinet,product,test,True
+S369,my order 5011 has not arrived yet,shipping,train,True
+S370,I signed up for the welcome offer but never got the code,promotions,train,True
+S371,the mobile app freezes on startup,technical,train,True
+S372,the website shows an error page at checkout,technical,train,True
+S373,tracking for order 7311 has not updated for days,shipping,train,True
+S374,my student discount disappeared from my account,promotions,train,True
+S375,the courier says delivered but nothing was at my door for order 7592,shipping,train,True
+S376,"got a double payment taken from my account, order 2403",billing,test,True
+S377,what size is the medium jacket in centimetres,product,train,True
+S378,two-factor code is not being sent to my phone,account,train,True
+S379,can you apply the loyalty discount to my past order 8916,promotions,test,True
+S380,the update broke the login screen on my tablet,technical,test,True
+S381,what size is the medium jacket in centimetres,product,train,True
+S382,"my profile shows someone else's name, please fix",account,test,True
+S383,why was I debited more than the total for order 9785,billing,train,True
+S384,my refund for order 1750 has not arrived,billing,train,True
+S385,still waiting on my money back for the cancelled order 3103,billing,test,True
+S386,there is an unexpected fee on my bill for order 9201,billing,train,True
+S387,tracking for order 5649 has not updated for days,shipping,train,True
+S388,the mobile app freezes on startup,technical,train,True
+S389,"my profile shows someone else's name, please fix",account,test,True
+S390,the mobile app freezes on startup,technical,train,True
+S391,pls reroute delivery of 6238 to my office,shipping,test,True
+S392,the website shows an error page at checkout,technical,train,True
+S393,please send a receipt for payment 3677,billing,train,True
+S394,videos will not play in the app,technical,train,True
+S395,I want to change the email linked to my profile,account,train,True
+S396,what material is the yoga mat made from,product,test,True
+S397,I was not given the promotional price shown in the advert,promotions,train,True
+S398,is this camera waterproof,product,train,True
+S399,how long does the vacuum battery last on one charge,product,test,True
+S400,money still not back on my card from return 6574,billing,train,True
+S401,what size is the medium jacket in centimetres,product,train,True
+S402,I cannot log in to my account,account,train,True
+S403,I signed up for the welcome offer but never got the code,promotions,train,True
+S404,there is an unexpected fee on my bill for order 6573,billing,train,True
+S405,I need to change the delivery date for order 5173,shipping,train,True
+S406,the mobile app freezes on startup,technical,train,True
+S407,the courier says delivered but nothing was at my door for order 6143,shipping,train,True
+S408,is this camera waterproof,product,train,True
+S409,I cannot log in to my account,account,train,True
+S410,my student discount disappeared from my account,promotions,train,True
+S411,the update broke the login screen on my tablet,technical,test,True
+S412,notifications stopped working after the last update,technical,train,True
+S413,the courier says delivered but nothing was at my door for order 8149,shipping,train,True
+S414,pls reroute delivery of 9540 to my office,shipping,test,True
+S415,chrgd twice for ordr 3646 pls help,billing,test,True
+S416,does the smart bulb work with voice assistants,product,train,True
+S417,my password reset email never arrives,account,train,True
+S418,please send a receipt for payment 9279,billing,train,True
+S419,my package for order 7653 arrived damaged,shipping,train,True
+S420,the coupon from the newsletter has expired,promotions,train,True
+S421,I was not given the promotional price shown in the advert,promotions,train,True
+S422,can I combine two discount codes,promotions,train,True
+S423,what is the battery life of the headphones,product,train,True
+S424,I was not given the promotional price shown in the advert,promotions,train,True
+S425,my order 5978 has not arrived yet,shipping,train,True
+S426,the website shows an error page at checkout,technical,train,True
+S427,the mobile app freezes on startup,technical,train,True
+S428,the mobile app freezes on startup,technical,train,True
+S429,two-factor code is not being sent to my phone,account,train,True
+S430,where is the reward points bonus I was promised,promotions,test,True
+S431,"can you check the amount on invoice 3705, it looks higher than agreed",billing,test,True
+S432,there is an unexpected fee on my bill for order 2084,billing,train,True
+S433,the box for 4788 came crushed and the item is broken,shipping,test,True
+S434,why was I debited more than the total for order 1053,billing,train,True
+S435,the sale price was not applied to my basket,promotions,train,True
+S436,when will order 1634 be dispatched,shipping,train,True
+S437,the voucher says valid but the checkout rejects it,promotions,train,True
+S438,I signed up for the welcome offer but never got the code,promotions,train,True
+S439,the sale price was not applied to my basket,promotions,train,True
+S440,which colours does the backpack come in,product,train,True
+S441,my student discount disappeared from my account,promotions,train,True
+S442,how do I delete my profile and saved details,account,train,True
+S443,my account is locked after too many attempts,account,train,True
+S444,the voucher says valid but the checkout rejects it,promotions,train,True
+S445,my account is locked after too many attempts,account,train,True
+S446,is the kettle dishwasher safe,product,train,True
+S447,what size is the medium jacket in centimetres,product,train,True
+S448,when will order 6663 be dispatched,shipping,train,True
+S449,does the blender have a warranty,product,train,True
+S450,I was not given the promotional price shown in the advert,promotions,train,True
+S451,the coupon from the newsletter has expired,promotions,train,True
+S452,I want to change the email linked to my profile,account,train,True
+S453,please update the address on my account for order 8744,account,train,True
+S454,I need to change the delivery date for order 4262,shipping,train,True
+S455,the update broke the login screen on my tablet,technical,test,True
+S456,I need to change the delivery date for order 3662,shipping,train,True
+S457,"unable to sign in since yesterday, it says invalid credentials",account,test,True
+S458,please send a receipt for payment 3266,billing,train,True
+S459,chrgd twice for ordr 4923 pls help,billing,test,True
+S460,the page never finishes loading on my phone,technical,train,True
+S461,my order 2776 has not arrived yet,shipping,train,True
+S462,does this laptop come with a charger,product,train,True
+S463,"hi, sorry to bother you, but my card was billed two times for order 6635",billing,train,True
+S464,order 3184 has shown out for delivery for 3 days now,shipping,test,True
+S465,my student discount disappeared from my account,promotions,train,True
+S466,"unable to sign in since yesterday, it says invalid credentials",account,test,True
+S467,my refund for order 7201 has not arrived,billing,train,True
+S468,videos will not play in the app,technical,train,True
+S469,promo code ignored at checkout even though its still in date,promotions,test,True
+S470,can you apply the loyalty discount to my past order 5183,promotions,test,True
+S471,the invoice for order 3621 shows the wrong amount,billing,train,True
+S472,the site times out when I add items to the cart,technical,train,True
+S473,"can you check the amount on invoice 2133, it looks higher than agreed",billing,test,True
+S474,can I combine two discount codes,promotions,train,True
+S475,videos will not play in the app,technical,train,True
+S476,the site times out when I add items to the cart,technical,train,True
+S477,app keeps force closing whenever i open the camera tab,technical,test,True
+S478,the website shows an error page at checkout,technical,train,True
+S479,the update broke the login screen on my tablet,technical,test,True
+S480,the page never finishes loading on my phone,technical,train,True
