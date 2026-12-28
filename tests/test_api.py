@@ -91,3 +91,25 @@ def test_ticket_persists_across_restarts(client):
     # A fresh startup against the same database should still have the ticket
     with TestClient(app) as restarted:
         assert restarted.get("/tickets/T100").status_code == 200
+
+def test_triage_endpoint_returns_result(client, monkeypatch):
+    from app import main
+    from app.llm_triage import TriageResult
+
+    def fake_triage(text):
+        return TriageResult(
+            category="billing",
+            sentiment="negative",
+            priority="high",
+            draft_reply="We are looking into it.",
+            source="llm",
+        )
+
+    monkeypatch.setattr(main, "triage_ticket", fake_triage)
+    response = client.post("/triage", json={"text": "I was charged twice"})
+    assert response.status_code == 200
+    assert response.json()["source"] == "llm"
+
+
+def test_triage_rejects_empty_text(client):
+    assert client.post("/triage", json={"text": ""}).status_code == 422

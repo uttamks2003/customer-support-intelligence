@@ -5,11 +5,12 @@ from pathlib import Path
 from typing import Annotated, Literal
 
 from fastapi import Depends, FastAPI, HTTPException
-from pydantic import ValidationError
+from pydantic import BaseModel, Field, ValidationError
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
 from app.database import Base, SessionLocal, engine, get_db
+from app.llm_triage import TriageResult, triage_ticket
 from app.models import TicketModel
 from app.schemas import Category, Ticket
 
@@ -105,6 +106,14 @@ def create_ticket(ticket: Ticket, db: DbSession) -> Ticket:
         db.rollback()
         raise HTTPException(status_code=409, detail="Ticket already exists")
     return ticket
+
+class TriageRequest(BaseModel):
+    text: str = Field(..., min_length=1)
+
+
+@app.post("/triage", response_model=TriageResult)
+def triage(body: TriageRequest) -> TriageResult:
+    return triage_ticket(body.text)
 
 
 @app.patch("/tickets/{ticket_id}", response_model=Ticket)
