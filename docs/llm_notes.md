@@ -13,3 +13,10 @@ Uttam Kumar · Customer Support Intelligence Platform
 ## Observations
 
 (to fill in as you test: response time per ticket, any malformed JSON, failure cases)
+
+## Live run
+
+- Ticket: "I was charged twice for my order and want my money back"
+- Result: category billing, sentiment negative, priority high, source llm
+- Timing: 5.2 s for a minimal JSON request. The first triage call timed out at 20 s (cold start, model loading into memory). Subsequent calls are within the timeout.
+- Decision: keep TIMEOUT_SECONDS = 20. Fallback path verified separately.
