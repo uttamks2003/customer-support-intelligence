@@ -38,4 +38,3 @@ Five questions is too few to measure reliability. The articles are synthetic and
 Sources are limited to articles within 0.10 of the best match score. Before this change, every article above the 0.35 threshold was cited, so the answer about bank credit times was credited to both refunds and password_reset. The margin is a heuristic chosen from one example and should be tested on the labelled set.
 
 A stronger approach is to label each passage with an ID, ask the model to list the IDs it used, and cite only those. That needs a structured response, which is the next step if the margin proves unreliable.
-
