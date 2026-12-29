@@ -1,10 +1,9 @@
-import os
-
 import httpx
 import pandas as pd
 import streamlit as st
 
-API_URL = os.getenv("API_URL", "http://127.0.0.1:8000")
+from app.config import API_URL
+
 TIMEOUT = 90.0  # triage can be slow on a cold model; the API has its own 20 s limit
 
 st.set_page_config(page_title="Customer Support Intelligence", layout="wide")

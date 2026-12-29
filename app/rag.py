@@ -7,11 +7,10 @@ import httpx
 import numpy as np
 from sentence_transformers import SentenceTransformer
 
+from app.config import LLM_MODEL, OLLAMA_URL, RAG_MIN_SCORE
+
 HELP_DIR = Path("data_sample/help_docs")
 EMBED_MODEL = "all-MiniLM-L6-v2"
-OLLAMA_URL = "http://localhost:11434/api/generate"
-LLM_NAME = "llama3.2:3b"
-MIN_SCORE = 0.35  # below this, the articles are treated as not answering the question
 SOURCE_MARGIN = 0.10  # cite only articles within this distance of the best score
 NOT_FOUND = "I could not find this in the help articles."
 
@@ -91,11 +90,19 @@ def retrieve(question: str, index: Index, top_k: int = 3) -> list[tuple[Chunk, f
     return [(index.chunks[i], float(scores[i])) for i in best]
 
 
+def select_sources(hits: list[tuple[Chunk, float]], margin: float = SOURCE_MARGIN) -> list[str]:
+    """Cite only articles scoring close to the best match."""
+    if not hits:
+        return []
+    best = max(score for _, score in hits)
+    return sorted({chunk.source for chunk, score in hits if score >= best - margin})
+
+
 def call_text(prompt: str) -> str:
     response = httpx.post(
         OLLAMA_URL,
         json={
-            "model": LLM_NAME,
+            "model": LLM_MODEL,
             "prompt": prompt,
             "stream": False,
             "options": {"temperature": 0},
@@ -116,17 +123,10 @@ def build_rag_prompt(question: str, chunks: list[Chunk]) -> str:
         f"Question: {question}\nAnswer:"
     )
 
-def select_sources(hits: list[tuple[Chunk, float]], margin: float = SOURCE_MARGIN) -> list[str]:
-    """Cite only articles scoring close to the best match."""
-    if not hits:
-        return []
-    best = max(score for _, score in hits)
-    return sorted({chunk.source for chunk, score in hits if score >= best - margin})
-
 
 def answer(question: str, index: Index, llm=call_text) -> dict:
     hits = retrieve(question, index)
-    evidence = [(chunk, score) for chunk, score in hits if score >= MIN_SCORE]
+    evidence = [(chunk, score) for chunk, score in hits if score >= RAG_MIN_SCORE]
     if not evidence:
         # Out of scope: skip the LLM entirely
         return {"answer": NOT_FOUND, "sources": [], "found": False}

@@ -9,10 +9,9 @@ import httpx
 import joblib
 from pydantic import BaseModel, Field, ValidationError
 
+from app.config import LLM_MODEL, OLLAMA_URL
 from app.schemas import Category
 
-OLLAMA_URL = "http://localhost:11434/api/generate"
-MODEL_NAME = "llama3.2:3b"
 MODEL_PATH = Path("models/ticket_classifier.joblib")
 TIMEOUT_SECONDS = 20.0
 
@@ -52,7 +51,7 @@ def call_llm(prompt: str) -> str:
     response = httpx.post(
         OLLAMA_URL,
         json={
-            "model": MODEL_NAME,
+            "model": LLM_MODEL,
             "prompt": prompt,
             "stream": False,
             "format": "json",
@@ -71,7 +70,7 @@ def load_classifier():
 
 
 def fallback_triage(text: str) -> TriageResult:
-    """Rule-free path: the Day 6 classifier picks the category, fixed values for the rest."""
+    """The Day 6 classifier picks the category; fixed values fill the other fields."""
     category = str(load_classifier().predict([text])[0])
     return TriageResult(
         category=category,
