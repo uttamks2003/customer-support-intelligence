@@ -1,4 +1,5 @@
 import json
+import logging
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 from pathlib import Path
@@ -11,11 +12,14 @@ from sqlalchemy.orm import Session
 
 from app.database import Base, SessionLocal, engine, get_db
 from app.llm_triage import TriageResult, triage_ticket
+from app.logging_config import configure_logging
 from app.models import TicketModel
 from app.rag import answer, build_index, load_documents
 from app.schemas import Category, Ticket
 
 DATA_PATH = Path("data_sample/tickets.json")
+configure_logging()
+logger = logging.getLogger(__name__)
 
 DbSession = Annotated[Session, Depends(get_db)]
 
@@ -152,10 +156,18 @@ def update_ticket(ticket_id: str, updates: dict, db: DbSession) -> Ticket:
 
 @app.post("/triage", response_model=TriageResult)
 def triage(body: TriageRequest) -> TriageResult:
-    return triage_ticket(body.text)
-
+    result = triage_ticket(body.text)
+    logger.info("triage source=%s category=%s", result.source, result.category.value)
+    return result
 
 @app.post("/ask")
 def ask(body: AskRequest, request: Request) -> dict:
     index = request.app.state.rag_index
-    return answer(body.question, index)
+    result = answer(body.question, index)
+    logger.info(
+        "ask found=%s sources=%s question=%r",
+        result["found"],
+        result["sources"],
+        body.question,
+    )
+    return result
