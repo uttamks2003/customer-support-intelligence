@@ -4,7 +4,9 @@ Uttam Kumar · Customer Support Intelligence Platform · Synthetic help articles
 
 ## Threshold
 
-MIN_SCORE = 0.35. Chosen so that the three answerable questions score 0.71 to 0.83, and the weather question scores 0.05.
+MIN_SCORE = 0.35 is a starting value, not a tuned one. It rejects unrelated questions (Paris weather scored 0.05) and passes clearly matching ones (0.71 to 0.83). It does not separate "related topic" from "answered by the text": the payment-method question scored 0.42, above the threshold, because it shares the topic "refund" with the refunds article. The threshold therefore cannot be the only protection against unanswered questions. The LLM's "not found" reply is the second check, and it depends on model behaviour.
+
+The value should be tuned on a larger labelled set (about 20 answerable and 20 unanswerable questions) before it is treated as a decision. Five questions are not enough to choose a value.
 
 ## Evaluation (5 questions)
 
