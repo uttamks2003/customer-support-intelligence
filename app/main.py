@@ -4,7 +4,7 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Annotated, Literal
 
-from fastapi import Depends, FastAPI, HTTPException
+from fastapi import Depends, FastAPI, HTTPException, Request
 from pydantic import BaseModel, Field, ValidationError
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
@@ -12,10 +12,20 @@ from sqlalchemy.orm import Session
 from app.database import Base, SessionLocal, engine, get_db
 from app.llm_triage import TriageResult, triage_ticket
 from app.models import TicketModel
+from app.rag import answer, build_index, load_documents
 from app.schemas import Category, Ticket
 
 DATA_PATH = Path("data_sample/tickets.json")
+
 DbSession = Annotated[Session, Depends(get_db)]
+
+
+class TriageRequest(BaseModel):
+    text: str = Field(..., min_length=1)
+
+
+class AskRequest(BaseModel):
+    question: str = Field(..., min_length=1)
 
 
 def to_model(ticket: Ticket) -> TicketModel:
@@ -58,6 +68,9 @@ def seed_if_empty() -> None:
 async def lifespan(app: FastAPI) -> AsyncIterator[None]:
     Base.metadata.create_all(bind=engine)
     seed_if_empty()
+    # Build the knowledge-base index once. Loading the embedding model is slow,
+    # so it must not happen per request.
+    app.state.rag_index = build_index(load_documents())
     yield
 
 
@@ -107,14 +120,6 @@ def create_ticket(ticket: Ticket, db: DbSession) -> Ticket:
         raise HTTPException(status_code=409, detail="Ticket already exists")
     return ticket
 
-class TriageRequest(BaseModel):
-    text: str = Field(..., min_length=1)
-
-
-@app.post("/triage", response_model=TriageResult)
-def triage(body: TriageRequest) -> TriageResult:
-    return triage_ticket(body.text)
-
 
 @app.patch("/tickets/{ticket_id}", response_model=Ticket)
 def update_ticket(ticket_id: str, updates: dict, db: DbSession) -> Ticket:
@@ -143,3 +148,14 @@ def update_ticket(ticket_id: str, updates: dict, db: DbSession) -> Ticket:
     db.commit()
     db.refresh(row)
     return to_schema(row)
+
+
+@app.post("/triage", response_model=TriageResult)
+def triage(body: TriageRequest) -> TriageResult:
+    return triage_ticket(body.text)
+
+
+@app.post("/ask")
+def ask(body: AskRequest, request: Request) -> dict:
+    index = request.app.state.rag_index
+    return answer(body.question, index)

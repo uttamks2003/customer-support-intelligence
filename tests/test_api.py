@@ -113,3 +113,25 @@ def test_triage_endpoint_returns_result(client, monkeypatch):
 
 def test_triage_rejects_empty_text(client):
     assert client.post("/triage", json={"text": ""}).status_code == 422
+
+def test_ask_endpoint_returns_answer_and_sources(client, monkeypatch):
+    from app import main
+
+    def fake_answer(question, index):
+        return {
+            "answer": "Refunds take 5 to 7 working days.",
+            "sources": ["refunds"],
+            "found": True,
+        }
+
+    monkeypatch.setattr(main, "answer", fake_answer)
+    response = client.post("/ask", json={"question": "how long do refunds take"})
+    assert response.status_code == 200
+    body = response.json()
+    assert body["found"] is True
+    assert body["sources"] == ["refunds"]
+    assert "answer" in body
+
+
+def test_ask_rejects_empty_question(client):
+    assert client.post("/ask", json={"question": ""}).status_code == 422
