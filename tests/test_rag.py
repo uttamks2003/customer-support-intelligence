@@ -1,6 +1,15 @@
 import pytest
 
-from app.rag import NOT_FOUND, answer, build_index, chunk_text, load_documents, retrieve
+from app.rag import (
+    NOT_FOUND,
+    Chunk,
+    answer,
+    build_index,
+    chunk_text,
+    load_documents,
+    retrieve,
+    select_sources,
+)
 
 
 @pytest.fixture(scope="module")
@@ -42,3 +51,9 @@ def test_answer_cites_source_when_evidence_found(index):
     result = answer("how long do refunds take", index, llm=fake_llm)
     assert result["found"] is True
     assert "refunds" in result["sources"]
+
+def test_weak_source_is_not_cited():
+    refunds = Chunk("refunds", "refund text")
+    password = Chunk("password_reset", "password text")
+    hits = [(refunds, 0.73), (password, 0.40)]
+    assert select_sources(hits) == ["refunds"]

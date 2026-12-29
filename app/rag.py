@@ -12,6 +12,7 @@ EMBED_MODEL = "all-MiniLM-L6-v2"
 OLLAMA_URL = "http://localhost:11434/api/generate"
 LLM_NAME = "llama3.2:3b"
 MIN_SCORE = 0.35  # below this, the articles are treated as not answering the question
+SOURCE_MARGIN = 0.10  # cite only articles within this distance of the best score
 NOT_FOUND = "I could not find this in the help articles."
 
 
@@ -115,6 +116,13 @@ def build_rag_prompt(question: str, chunks: list[Chunk]) -> str:
         f"Question: {question}\nAnswer:"
     )
 
+def select_sources(hits: list[tuple[Chunk, float]], margin: float = SOURCE_MARGIN) -> list[str]:
+    """Cite only articles scoring close to the best match."""
+    if not hits:
+        return []
+    best = max(score for _, score in hits)
+    return sorted({chunk.source for chunk, score in hits if score >= best - margin})
+
 
 def answer(question: str, index: Index, llm=call_text) -> dict:
     hits = retrieve(question, index)
@@ -127,5 +135,5 @@ def answer(question: str, index: Index, llm=call_text) -> dict:
     if text == NOT_FOUND:
         return {"answer": NOT_FOUND, "sources": [], "found": False}
 
-    sources = sorted({chunk.source for chunk, _ in evidence})
+    sources = select_sources(evidence)
     return {"answer": text, "sources": sources, "found": True}
