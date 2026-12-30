@@ -105,6 +105,7 @@ Scores are on synthetic data. Test sentences were held out from training, so the
 - **Startup time.** The API loads the embedding model at startup, which adds a few seconds.
 - **Fallback reply is a fixed template** and should be reviewed before any real use.
 - **Not production-ready.** There is no authentication, no rate limiting, and the database is local SQLite.
+- **Docker not verified.** The project was developed and tested on Windows without Docker. It runs locally with the commands in Run order.
 
 ## Project structure
 
